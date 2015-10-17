@@ -1,4 +1,7 @@
-## Legend
+This list specifies which elements of ISO/IEC 8632:1999 are currently read (and, if necessary, interpreted) by ```CgmInfo```.
+Actual usage of those elements is up to the given application and not documented here (unless part of a non-informational/sample application)
+
+### Legend
 - **B**: Binary encoding (ISO/IEC 8632-3:1999)
 - **T**: Text encoding (ISO/IEC 8632-4:1999)
 - **Y**: Yes (element is fully supported)
@@ -138,5 +141,5 @@
 |---|---|---|---|
 |```APPLICATION STRUCTURE ATTRIBUTE```|P|P|Not all data record types are currently supported.<br/>Binary:<ul><li>```Reserved``` (obviously) returns nothing</li><li>```Bit Stream``` and ```Color List``` are not supported (lack of documentation/samples)</li></ul>Text:<ul><li>```Reserved``` (obviously) returns nothing</li><li>Nested ```Structured Data Record``` are not supported (requires a re-write of the parser)</li><li>```Color Direct```, ```Enumerated```, ```Viewport Coordinate``` and ```Color Component``` are not supported (requires a re-write of the parser)</li><li>```Bit Stream``` and ```Color List``` are not supported (lack of documentation/samples)</ul>|
 
-## References
+### References
 - [ISO/IEC 9973 Items Register](http://isotc.iso.org/livelink/livelink/fetch/-8916524/8916549/8916590/6208440/iso_items_register.html?nodeid=7395736&vernum=-2)
