@@ -110,6 +110,40 @@ Actual usage of those elements is up to the given application and not documented
 |```MITRE LIMIT```|Y|Y||
 |```TRANSPARENT CELL COLOUR```|Y|Y||
 
+## Graphical Primitive elements (B: Element Class 4)
+
+| |B|T|Comments|
+|---|---|---|---|
+|```POLYLINE```|Y|Y||
+|```DISJOINT POLYLINE```|N|N||
+|```POLYMARKER```|N|N||
+|```TEXT```|Y|Y||
+|```RESTRICTED TEXT```|Y|Y||
+|```APPEND TEXT```|Y|Y||
+|```POLYGON```|Y|Y||
+|```POLYGON SET```|N|N||
+|```CELL ARRAY```|N|N||
+|```GENERALIZED DRAWING PRIMITIVE```|N|N||
+|```RECTANGLE```|Y|Y||
+|```CIRCLE```|Y|Y||
+|```CIRCULAR ARC 3 POINT```|N|N||
+|```CIRCULAR ARC 3 POINT CLOSE```|N|N||
+|```CIRCULAR ARC CENTRE```|Y|Y||
+|```CIRCULAR ARC CENTRE CLOSE```|N|N||
+|```ELLIPSE```|Y|Y||
+|```ELLIPTICAL ARC```|Y|Y||
+|```ELLIPTICAL ARC CLOSE```|N|N||
+|```CIRCULAR ARC CENTRE REVERSED```|N|N||
+|```CONNECTING EDGE```|N|N||
+|```HYPERBOLIC ARC```|N|N||
+|```PARABOLIC ARC```|N|N||
+|```NON-UNIFORM B-SPLINE```|N|N||
+|```NON-UNIFORM RATIONAL B-SPLINE```|N|N||
+|```POLYBEZIER```|N|N||
+|```POLYSYMBOL```|N|N||
+|```BITONAL TILE```|N|N||
+|```TILE```|N|N||
+
 ## Escape elements (B: Element Class 6)
 
 | |B|T|Comments|
