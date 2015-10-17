@@ -144,6 +144,62 @@ Actual usage of those elements is up to the given application and not documented
 |```BITONAL TILE```|N|N||
 |```TILE```|N|N||
 
+## Attribute elements (B: Element Class 5)
+
+| |B|T|Comments|
+|---|---|---|---|
+|```LINE BUNDLE INDEX```|N|N||
+|```LINE TYPE```|N|N||
+|```LINE WIDTH```|N|N||
+|```LINE COLOUR```|N|N||
+|```MARKER BUNDLE INDEX```|N|N||
+|```MARKER TYPE```|N|N||
+|```MARKER SIZE```|N|N||
+|```MARKER COLOUR```|N|N||
+|```TEXT BUNDLE INDEX```|N|N||
+|```TEXT FONT INDEX```|N|N||
+|```TEXT PRECISION```|N|N||
+|```CHARACTER EXPANSION FACTOR```|N|N||
+|```CHARACTER SPACING```|N|N||
+|```TEXT COLOUR```|N|N||
+|```CHARACTER HEIGHT```|N|N||
+|```CHARACTER ORIENTATION```|N|N||
+|```TEXT PATH```|N|N||
+|```TEXT ALIGNMENT```|N|N||
+|```CHARACTER SET INDEX```|N|N||
+|```ALTERNATE CHARACTER SET INDEX```|N|N||
+|```FILL BUNDLE INDEX```|N|N||
+|```INTERIOR STYLE```|N|N||
+|```FILL COLOUR```|N|N||
+|```HATCH INDEX```|N|N||
+|```PATTERN INDEX```|N|N||
+|```EDGE BUNDLE INDEX```|N|N||
+|```EDGE TYPE```|N|N||
+|```EDGE WIDTH```|N|N||
+|```EDGE COLOUR```|N|N||
+|```EDGE VISIBILITY```|N|N||
+|```FILL REFERENCE POINT```|N|N||
+|```PATTERN TABLE```|N|N||
+|```PATTERN SIZE```|N|N||
+|```COLOUR TABLE```|N|N||
+|```ASPECT SOURCE FLAGS```|N|N||
+|```PICK IDENTIFIER```|N|N||
+|```LINE CAP```|N|N||
+|```LINE JOIN```|N|N||
+|```LINE TYPE CONTINUATION```|N|N||
+|```LINE TYPE INITIAL OFFSET```|N|N||
+|```TEXT SCORE TYPE```|N|N||
+|```RESTRICTED TEXT TYPE```|N|N||
+|```INTERPOLATED INTERIOR```|N|N||
+|```EDGE CAP```|N|N||
+|```EDGE JOIN```|N|N||
+|```EDGE TYPE CONTINUATION```|N|N||
+|```EDGE TYPE INITIAL OFFSET```|N|N||
+|```SYMBOL LIBRARY INDEX```|N|N||
+|```SYMBOL COLOUR```|N|N||
+|```SYMBOL SIZE```|N|N||
+|```SYMBOL ORIENTATION```|N|N||
+
 ## Escape elements (B: Element Class 6)
 
 | |B|T|Comments|
