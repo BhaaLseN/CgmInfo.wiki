@@ -86,5 +86,57 @@
 |```GEOMETRIC PATTERN DEFINITION```|Y|Y||
 |```APPLICATION STRUCTURE DIRECTORY```|N|N||
 
+## Control elements (B: Element Class 3)
+
+| |B|T|Comments|
+|---|---|---|---|
+|```VDC INTEGER PRECISION```|Y|Y||
+|```VDC REAL PRECISION```|Y|Y||
+|```AUXILIARY COLOUR```|Y|Y||
+|```TRANSPARENCY```|Y|Y||
+|```CLIP RECTANGLE```|Y|Y||
+|```CLIP INDICATOR```|Y|Y||
+|```LINE CLIPPING MODE```|Y|Y||
+|```MARKER CLIPPING MODE```|Y|Y||
+|```EDGE CLIPPING MODE```|Y|Y||
+|```NEW REGION```|Y|Y||
+|```SAVE PRIMITIVE CONTEXT```|Y|Y||
+|```RESTORE PRIMITIVE CONTEXT  ```|Y|Y||
+|```PROTECTION REGION INDICATOR```|Y|Y||
+|```GENERALIZED TEXT PATH MODE```|Y|Y||
+|```MITRE LIMIT```|Y|Y||
+|```TRANSPARENT CELL COLOUR```|Y|Y||
+
+## Escape elements (B: Element Class 6)
+
+| |B|T|Comments|
+|---|---|---|---|
+|```ESCAPE```|N|N||
+
+## External elements (B: Element Class 7)
+
+| |B|T|Comments|
+|---|---|---|---|
+|```MESSAGE```|N|N||
+|```APPLICATION DATA```|N|N||
+
+## Segment elements (B: Element Class 8)
+
+| |B|T|Comments|
+|---|---|---|---|
+|```COPY SEGMENT```|N|N||
+|```INHERITANCE FILTER```|N|N||
+|```CLIP INHERITANCE```|N|N||
+|```SEGMENT TRANSFORMATION```|N|N||
+|```SEGMENT HIGHLIGHTING```|N|N||
+|```SEGMENT DISPLAY PRIORITY```|N|N||
+|```SEGMENT PICK PRIORITY```|N|N||
+
+## Application Structure Descriptor elements (B: Element Class 9)
+
+| |B|T|Comments|
+|---|---|---|---|
+|```APPLICATION STRUCTURE ATTRIBUTE```|P|P|Not all data record types are currently supported.<br/>Binary:<ul><li>```Reserved``` (obviously) returns nothing</li><li>```Bit Stream``` and ```Color List``` are not supported (lack of documentation/samples)</li></ul>Text:<ul><li>```Reserved``` (obviously) returns nothing</li><li>Nested ```Structured Data Record``` are not supported (requires a re-write of the parser)</li><li>```Color Direct```, ```Enumerated```, ```Viewport Coordinate``` and ```Color Component``` are not supported (requires a re-write of the parser)</li><li>```Bit Stream``` and ```Color List``` are not supported (lack of documentation/samples)</ul>|
+
 ## References
 - [ISO/IEC 9973 Items Register](http://isotc.iso.org/livelink/livelink/fetch/-8916524/8916549/8916590/6208440/iso_items_register.html?nodeid=7395736&vernum=-2)
