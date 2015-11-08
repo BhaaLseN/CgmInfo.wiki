@@ -148,54 +148,54 @@ Actual usage of those elements is up to the given application and not documented
 
 | |B|T|Comments|
 |---|---|---|---|
-|```LINE BUNDLE INDEX```|N|N||
-|```LINE TYPE```|N|N||
-|```LINE WIDTH```|N|N||
-|```LINE COLOUR```|N|N||
-|```MARKER BUNDLE INDEX```|N|N||
-|```MARKER TYPE```|N|N||
-|```MARKER SIZE```|N|N||
-|```MARKER COLOUR```|N|N||
-|```TEXT BUNDLE INDEX```|N|N||
-|```TEXT FONT INDEX```|N|N||
-|```TEXT PRECISION```|N|N||
-|```CHARACTER EXPANSION FACTOR```|N|N||
-|```CHARACTER SPACING```|N|N||
-|```TEXT COLOUR```|N|N||
-|```CHARACTER HEIGHT```|N|N||
-|```CHARACTER ORIENTATION```|N|N||
-|```TEXT PATH```|N|N||
-|```TEXT ALIGNMENT```|N|N||
-|```CHARACTER SET INDEX```|N|N||
-|```ALTERNATE CHARACTER SET INDEX```|N|N||
-|```FILL BUNDLE INDEX```|N|N||
-|```INTERIOR STYLE```|N|N||
-|```FILL COLOUR```|N|N||
-|```HATCH INDEX```|N|N||
-|```PATTERN INDEX```|N|N||
-|```EDGE BUNDLE INDEX```|N|N||
-|```EDGE TYPE```|N|N||
-|```EDGE WIDTH```|N|N||
-|```EDGE COLOUR```|N|N||
-|```EDGE VISIBILITY```|N|N||
-|```FILL REFERENCE POINT```|N|N||
-|```PATTERN TABLE```|N|N||
-|```PATTERN SIZE```|N|N||
-|```COLOUR TABLE```|N|N||
-|```ASPECT SOURCE FLAGS```|N|N||
-|```PICK IDENTIFIER```|N|N||
-|```LINE CAP```|N|N||
-|```LINE JOIN```|N|N||
-|```LINE TYPE CONTINUATION```|N|N||
-|```LINE TYPE INITIAL OFFSET```|N|N||
+|```LINE BUNDLE INDEX```|Y|Y||
+|```LINE TYPE```|Y|Y|Includes index 6-16 from ISO-IR|
+|```LINE WIDTH```|Y|Y||
+|```LINE COLOUR```|Y|Y||
+|```MARKER BUNDLE INDEX```|Y|Y||
+|```MARKER TYPE```|Y|Y|Includes index 6-26 from ISO-IR|
+|```MARKER SIZE```|Y|Y||
+|```MARKER COLOUR```|Y|Y||
+|```TEXT BUNDLE INDEX```|Y|Y||
+|```TEXT FONT INDEX```|Y|Y||
+|```TEXT PRECISION```|Y|Y||
+|```CHARACTER EXPANSION FACTOR```|Y|Y||
+|```CHARACTER SPACING```|Y|Y||
+|```TEXT COLOUR```|Y|Y||
+|```CHARACTER HEIGHT```|Y|Y||
+|```CHARACTER ORIENTATION```|Y|Y||
+|```TEXT PATH```|Y|Y||
+|```TEXT ALIGNMENT```|Y|Y||
+|```CHARACTER SET INDEX```|Y|Y||
+|```ALTERNATE CHARACTER SET INDEX```|Y|Y||
+|```FILL BUNDLE INDEX```|Y|Y||
+|```INTERIOR STYLE```|Y|Y||
+|```FILL COLOUR```|Y|Y||
+|```HATCH INDEX```|Y|Y|Includes index 7-19 from ISO-IR|
+|```PATTERN INDEX```|Y|Y||
+|```EDGE BUNDLE INDEX```|Y|Y||
+|```EDGE TYPE```|Y|Y||
+|```EDGE WIDTH```|Y|Y||
+|```EDGE COLOUR```|Y|Y||
+|```EDGE VISIBILITY```|Y|Y||
+|```FILL REFERENCE POINT```|Y|Y||
+|```PATTERN TABLE```|Y|Y||
+|```PATTERN SIZE```|Y|Y||
+|```COLOUR TABLE```|Y|Y||
+|```ASPECT SOURCE FLAGS```|Y|Y||
+|```PICK IDENTIFIER```|Y|Y||
+|```LINE CAP```|Y|Y||
+|```LINE JOIN```|Y|Y||
+|```LINE TYPE CONTINUATION```|Y|Y||
+|```LINE TYPE INITIAL OFFSET```|Y|Y||
 |```TEXT SCORE TYPE```|N|N||
-|```RESTRICTED TEXT TYPE```|N|N||
-|```INTERPOLATED INTERIOR```|N|N||
-|```EDGE CAP```|N|N||
-|```EDGE JOIN```|N|N||
-|```EDGE TYPE CONTINUATION```|N|N||
-|```EDGE TYPE INITIAL OFFSET```|N|N||
-|```SYMBOL LIBRARY INDEX```|N|N||
+|```RESTRICTED TEXT TYPE```|Y|Y||
+|```INTERPOLATED INTERIOR```|Y|Y||
+|```EDGE CAP```|Y|Y||
+|```EDGE JOIN```|Y|Y||
+|```EDGE TYPE CONTINUATION```|Y|Y||
+|```EDGE TYPE INITIAL OFFSET```|Y|Y||
+|```SYMBOL LIBRARY INDEX```|N|N|Never seen any file using this. Got any? Contact me, open an issue or throw a PR right away!|
 |```SYMBOL COLOUR```|N|N||
 |```SYMBOL SIZE```|N|N||
 |```SYMBOL ORIENTATION```|N|N||
