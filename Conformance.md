@@ -204,26 +204,26 @@ Actual usage of those elements is up to the given application and not documented
 
 | |B|T|Comments|
 |---|---|---|---|
-|```ESCAPE```|N|N||
+|```ESCAPE```|P|P|Values 1-22 registered with the ISO-IR are recognized by name, but not resolved as structured data. They are returned as `StructuredDataRecord` though.|
 
 ## External elements (B: Element Class 7)
 
 | |B|T|Comments|
 |---|---|---|---|
-|```MESSAGE```|N|N||
-|```APPLICATION DATA```|N|N||
+|```MESSAGE```|Y|Y||
+|```APPLICATION DATA```|Y|Y||
 
 ## Segment elements (B: Element Class 8)
 
 | |B|T|Comments|
 |---|---|---|---|
-|```COPY SEGMENT```|N|N||
-|```INHERITANCE FILTER```|N|N||
-|```CLIP INHERITANCE```|N|N||
-|```SEGMENT TRANSFORMATION```|N|N||
-|```SEGMENT HIGHLIGHTING```|N|N||
-|```SEGMENT DISPLAY PRIORITY```|N|N||
-|```SEGMENT PICK PRIORITY```|N|N||
+|```COPY SEGMENT```|Y|Y||
+|```INHERITANCE FILTER```|Y|Y||
+|```CLIP INHERITANCE```|Y|Y||
+|```SEGMENT TRANSFORMATION```|Y|Y||
+|```SEGMENT HIGHLIGHTING```|Y|Y||
+|```SEGMENT DISPLAY PRIORITY```|Y|Y||
+|```SEGMENT PICK PRIORITY```|Y|Y||
 
 ## Application Structure Descriptor elements (B: Element Class 9)
 
