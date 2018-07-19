@@ -141,8 +141,8 @@ Actual usage of those elements is up to the given application and not documented
 |`NON-UNIFORM RATIONAL B-SPLINE`|Y|Y||
 |`POLYBEZIER`|Y|Y||
 |`POLYSYMBOL`|N|N|Depends on `SYMBOL` attributes|
-|`BITONAL TILE`|N|N||
-|`TILE`|N|N||
+|`BITONAL TILE`|Y|Y||
+|`TILE`|Y|Y||
 
 ## Attribute elements (B: Element Class 5)
 
