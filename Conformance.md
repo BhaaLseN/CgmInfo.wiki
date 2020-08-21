@@ -1,5 +1,7 @@
 This list specifies which elements of ISO/IEC 8632:1999 are currently read (and, if necessary, interpreted) by `CgmInfo`.
-Actual usage of those elements is up to the given application and not documented here (unless part of a non-informational/sample application)
+Actual usage of those elements is up to the given application and not documented here (unless part of a non-informational/sample application).
+
+Unless otherwise noted, the same set of elements is also supported for writing.
 
 ### Legend
 - **B**: Binary encoding (ISO/IEC 8632-3:1999)
@@ -50,7 +52,7 @@ Actual usage of those elements is up to the given application and not documented
 |`MAXIMUM COLOUR INDEX`|Y|Y||
 |`COLOUR VALUE EXTENT`|Y|Y|Notes see `COLOUR MODEL`|
 |`METAFILE ELEMENT LIST`|Y|Y|Only pseudo-class -1 names are expanded, others are left as `"Class x, Id y"`|
-|`METAFILE DEFAULTS REPLACEMENT`|Y|Y||
+|`METAFILE DEFAULTS REPLACEMENT`|Y|Y|No writer support at this point|
 |`FONT LIST`|Y|Y||
 |`CHARACTER SET LIST`|Y|Y||
 |`CHARACTER CODING ANNOUNCER`|Y|Y||
