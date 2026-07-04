@@ -52,7 +52,7 @@ Unless otherwise noted, the same set of elements is also supported for writing.
 |`MAXIMUM COLOUR INDEX`|Y|Y||
 |`COLOUR VALUE EXTENT`|Y|Y|Notes see `COLOUR MODEL`|
 |`METAFILE ELEMENT LIST`|Y|Y|Only pseudo-class -1 names are expanded, others are left as `"Class x, Id y"`|
-|`METAFILE DEFAULTS REPLACEMENT`|Y|Y|No writer support at this point|
+|`METAFILE DEFAULTS REPLACEMENT`|Y|Y||
 |`FONT LIST`|Y|Y||
 |`CHARACTER SET LIST`|Y|Y||
 |`CHARACTER CODING ANNOUNCER`|Y|Y||
